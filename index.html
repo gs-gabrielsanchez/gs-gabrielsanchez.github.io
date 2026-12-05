@@ -1,50 +1,242 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-bs-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Suite de Proyectos</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel Sánchez | Suite de Software & Aplicaciones</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
 </head>
-<body class="bg-dark text-light">
+<body class="bg-body-tertiary d-flex flex-column min-vh-100">
 
-  <nav class="navbar navbar-dark bg-black border-bottom border-secondary">
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top">
     <div class="container">
-      <span class="navbar-brand fw-bold">Mi Suite de Software</span>
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-cpu-fill text-primary fs-4"></i>
+        <span>GS<span class="text-primary">.Suite</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#tecnologias">Stack Tecnológico</a>
+          </li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-outline-primary btn-sm px-3" href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener">
+              <i class="bi bi-github me-1"></i> GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
     </div>
   </nav>
 
-  <main class="container py-5">
-    <div class="text-center mb-5">
-      <h1 class="display-5 fw-bold">Mis Aplicaciones y Proyectos</h1>
-      <p class="text-secondary">Descarga directa de APKs y acceso a mis sistemas.</p>
+  <!-- Sección Principal (Hero) -->
+  <header class="bg-body border-bottom py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="badge text-bg-primary bg-opacity-10 text-primary border border-primary-subtle rounded-pill px-3 py-2 mb-3">
+            <i class="bi bi-shield-check me-1"></i> Repositorio Oficial de Software & APKs
+          </span>
+          <h1 class="display-5 fw-bold mb-3">
+            Desarrollo de Software, Sistemas Web y Aplicaciones Móviles
+          </h1>
+          <p class="lead text-body-secondary mb-4">
+            Bienvenido a mi suite centralizada de proyectos. Aquí encontrarás el código fuente, documentación y descargas directas y verificadas de mis aplicaciones Android y sistemas a medida.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#proyectos" class="btn btn-primary btn-lg px-4">
+              <i class="bi bi-grid-fill me-2"></i>Explorar Suite
+            </a>
+            <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-lg px-4">
+              <i class="bi bi-code-slash me-2"></i>Ver Repositorios
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card border-secondary-subtle bg-body-tertiary shadow-sm">
+            <div class="card-body p-4">
+              <h6 class="text-uppercase text-body-secondary fw-semibold small mb-3">Resumen de la Suite</h6>
+              <ul class="list-group list-group-flush bg-transparent">
+                <li class="list-group-item bg-transparent px-0 d-flex justify-content-between align-items-center">
+                  <span><i class="bi bi-android2 text-success me-2"></i>Apps Android (APK)</span>
+                  <span class="badge text-bg-secondary rounded-pill">Releases Directos</span>
+                </li>
+                <li class="list-group-item bg-transparent px-0 d-flex justify-content-between align-items-center">
+                  <span><i class="bi bi-globe2 text-info me-2"></i>Sistemas Web</span>
+                  <span class="badge text-bg-secondary rounded-pill">Full Stack</span>
+                </li>
+                <li class="list-group-item bg-transparent px-0 d-flex justify-content-between align-items-center">
+                  <span><i class="bi bi-lock-fill text-warning me-2"></i>Distribución</span>
+                  <span class="badge text-bg-success-subtle text-success border border-success-subtle rounded-pill">HTTPS / GitHub</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Catálogo de Proyectos -->
+  <main id="proyectos" class="container py-5 flex-grow-1">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-2">
+      <div>
+        <h2 class="h3 fw-bold mb-1">Suite de Proyectos</h2>
+        <p class="text-body-secondary mb-0">Selecciona una aplicación para descargar su instalador o revisar el código.</p>
+      </div>
+      <span class="text-body-secondary small">
+        <i class="bi bi-info-circle me-1"></i> Los archivos APK se alojan en GitHub Releases
+      </span>
     </div>
 
     <div class="row g-4">
-      <!-- Tarjeta de Proyecto 1 -->
-      <div class="col-md-6">
-        <div class="card bg-secondary bg-opacity-10 border-secondary h-100 text-light">
-          <div class="card-body">
-            <h5 class="card-title">Nombre de tu App 1 (Android)</h5>
-            <p class="card-text text-secondary">Breve descripción de lo que hace tu aplicación y su versión actual (v1.0).</p>
-            <a href="AQUI_EL_ENLACE_DE_TU_APK" class="btn btn-primary">Descargar APK</a>
-            <a href="https://github.com/TU_USUARIO/TU_REPO" class="btn btn-outline-light ms-2">Ver Código</a>
+
+      <!-- PROYECTO 1 (Ejemplo App Android con APK) -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-secondary-subtle shadow-sm">
+          <div class="card-header bg-transparent border-bottom-0 pt-4 px-4 d-flex justify-content-between align-items-start">
+            <div class="bg-primary bg-opacity-10 text-primary rounded-3 p-3">
+              <i class="bi bi-android2 fs-3"></i>
+            </div>
+            <span class="badge text-bg-success-subtle text-success border border-success-subtle">
+              v1.0.0 • Estable
+            </span>
+          </div>
+          <div class="card-body px-4">
+            <h5 class="card-title fw-bold">Nombre de tu App Android</h5>
+            <p class="card-text text-body-secondary small">
+              Descripción clara de lo que resuelve tu aplicación móvil, sus funciones principales y requisitos de Android.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-3">
+              <span class="badge text-bg-secondary">Android</span>
+              <span class="badge text-bg-secondary">APK</span>
+              <span class="badge text-bg-secondary">Java / Kotlin</span>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-top-0 pb-4 px-4 pt-0">
+            <div class="d-grid gap-2">
+              <a href="PEGA_AQUI_EL_LINK_DEL_APK_EN_RELEASE" class="btn btn-primary">
+                <i class="bi bi-download me-2"></i>Descargar APK
+              </a>
+              <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-github me-1"></i> Código Fuente
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Tarjeta de Proyecto 2 -->
-      <div class="col-md-6">
-        <div class="card bg-secondary bg-opacity-10 border-secondary h-100 text-light">
-          <div class="card-body">
-            <h5 class="card-title">Nombre de tu Proyecto 2</h5>
-            <p class="card-text text-secondary">Descripción de otro sistema, herramienta o aplicación de tu suite.</p>
-            <a href="#" class="btn btn-primary">Abrir Proyecto</a>
+      <!-- PROYECTO 2 (Ejemplo Sistema Web / Plataforma) -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-secondary-subtle shadow-sm">
+          <div class="card-header bg-transparent border-bottom-0 pt-4 px-4 d-flex justify-content-between align-items-start">
+            <div class="bg-info bg-opacity-10 text-info rounded-3 p-3">
+              <i class="bi bi-window-stack fs-3"></i>
+            </div>
+            <span class="badge text-bg-info-subtle text-info border border-info-subtle">
+              Sistema Web
+            </span>
+          </div>
+          <div class="card-body px-4">
+            <h5 class="card-title fw-bold">Sistema de Gestión Web</h5>
+            <p class="card-text text-body-secondary small">
+              Plataforma web responsiva con control de acceso por roles, panel administrativo y gestión de base de datos.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-3">
+              <span class="badge text-bg-secondary">PHP</span>
+              <span class="badge text-bg-secondary">MySQL</span>
+              <span class="badge text-bg-secondary">Bootstrap 5</span>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-top-0 pb-4 px-4 pt-0">
+            <div class="d-grid gap-2">
+              <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-primary">
+                <i class="bi bi-box-arrow-up-right me-2"></i>Ver Proyecto
+              </a>
+              <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-github me-1"></i> Código Fuente
+              </a>
+            </div>
           </div>
         </div>
       </div>
+
+      <!-- PROYECTO 3 (Ejemplo Herramienta / Automatización) -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-secondary-subtle shadow-sm">
+          <div class="card-header bg-transparent border-bottom-0 pt-4 px-4 d-flex justify-content-between align-items-start">
+            <div class="bg-warning bg-opacity-10 text-warning rounded-3 p-3">
+              <i class="bi bi-terminal-fill fs-3"></i>
+            </div>
+            <span class="badge text-bg-warning-subtle text-warning border border-warning-subtle">
+              En Desarrollo
+            </span>
+          </div>
+          <div class="card-body px-4">
+            <h5 class="card-title fw-bold">Asistente & Automatización</h5>
+            <p class="card-text text-body-secondary small">
+              Herramienta de automatización e integración de servicios diseñada para optimizar tareas y control local.
+            </p>
+            <div class="d-flex flex-wrap gap-1 mt-3">
+              <span class="badge text-bg-secondary">Linux</span>
+              <span class="badge text-bg-secondary">APIs</span>
+              <span class="badge text-bg-secondary">Backend</span>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent border-top-0 pb-4 px-4 pt-0">
+            <div class="d-grid gap-2">
+              <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-primary">
+                <i class="bi bi-journal-code me-2"></i>Ver Detalles
+              </a>
+              <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm">
+                <i class="bi bi-github me-1"></i> Código Fuente
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
+
+    <!-- Sección Stack Tecnológico -->
+    <section id="tecnologias" class="mt-5 pt-4 border-top">
+      <div class="row align-items-center g-3">
+        <div class="col-md-4">
+          <h3 class="h5 fw-bold mb-1">Tecnologías y Herramientas</h3>
+          <p class="text-body-secondary small mb-0">Entornos utilizados en el desarrollo de esta suite.</p>
+        </div>
+        <div class="col-md-8">
+          <div class="d-flex flex-wrap gap-2 justify-content-md-end">
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">Android / APK</span>
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">PHP</span>
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">HTML5 & Bootstrap 5</span>
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">JavaScript</span>
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">MySQL / MariaDB</span>
+            <span class="badge text-bg-dark border border-secondary-subtle px-3 py-2">Linux / Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- Pie de Página -->
+  <footer class="bg-body border-top py-4 mt-auto">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-body-secondary small">
+      <span>© 2026 Gabriel Sánchez — Suite de Desarrollo</span>
+      <a href="https://github.com/gs-gabrielsanchez" target="_blank" rel="noopener" class="text-decoration-none text-body-secondary">
+        <i class="bi bi-github me-1"></i>github.com/gs-gabrielsanchez
+      </a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
